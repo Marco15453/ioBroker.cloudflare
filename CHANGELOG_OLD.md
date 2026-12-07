@@ -1,9 +1,13 @@
 # Older changes
+## 1.2.12 (2026-09-18)
+* Fixed ioBroker Bot issues
+* Updated packages.json
+
+
 ## 1.2.11 (2026-05-16)
 * Fixed #41
 * Update Node.js Version in test-and-release workflow
 * (copilot) Adapter requires node.js >= 22 now
-
 
 ## 1.2.10 (2026-01-25)
 * Updated Workflows

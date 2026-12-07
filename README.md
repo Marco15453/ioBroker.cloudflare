@@ -19,7 +19,7 @@ Automatically updates the registered domain name at Cloudflare with your public 
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.2.17 (2026-12-07)
 * Fixed issues with workflow and issues detexcted by ioBroker-Bot
 * Updated Packages
 
@@ -39,10 +39,6 @@ Automatically updates the registered domain name at Cloudflare with your public 
 * Fixed some issues with npm
 * Fixed S5004
 * Converted Translations
-
-### 1.2.12 (2026-09-18)
-* Fixed ioBroker Bot issues
-* Updated packages.json
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

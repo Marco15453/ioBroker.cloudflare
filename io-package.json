@@ -1,9 +1,22 @@
 {
   "common": {
     "name": "cloudflare",
-    "version": "1.2.16",
+    "version": "1.2.17",
     "tier": 2,
     "news": {
+      "1.2.17": {
+        "en": "Fixed issues with workflow and issues detexcted by ioBroker-Bot\nUpdated Packages",
+        "de": "Workflow-Probleme und vom ioBroker-Bot erkannte Probleme behoben\nNeue Pakete",
+        "ru": "Исправлены проблемы с рабочим процессом и проблемы, обнаруженные IOBroker-bot\nОбновленные пакеты",
+        "pt": "Problemas de fluxo de trabalho e detectados pelo IOBroker-Bot\nPacotes novos",
+        "nl": "Problemen opgelost met de workflow en problemen die door IOBroker-bot zijn gedetecteerd\nBijgewerkte pakketten",
+        "fr": "Problèmes de flux de travail résolus et détectés par IOBroker-bot\nPackages mis à jour",
+        "it": "Problemi risolti e rilevati da IObroker-Bot\nPacchetti nuovi",
+        "es": "Se corrigieron problemas con el flujo de trabajo y los detectó IOBroker-bot\nPaquetes nuevos",
+        "pl": "Naprawiono problemy z przepływem pracy i problemy wykryte przez ioBroker-bot\nZaktualizowane pakiety",
+        "uk": "Виправлені проблеми з робочим процесом і проблеми, виявлені IObroker-ботом\nОновлені пакети",
+        "zh-cn": "修复了工作流程问题和 iobroker-bot 检测到的问题\n更新的软件包"
+      },
       "1.2.16": {
         "en": "Fixed warnings by ioBroker-Bot (W0066)\nFixed suggestions by ioBroker-Bot (S4054)",
         "de": "Warnung von IOBroker-Bot behoben (W0066)\nVorschläge von ioBroker-Bot (S4054) behoben",
@@ -81,19 +94,6 @@
         "pl": "Naprawiono # 33\nNaprawiono # 34",
         "uk": "Виправлено #33\nВиправлено #34",
         "zh-cn": "固定 # 33\n固定的34号"
-      },
-      "1.2.8": {
-        "en": "Fixed #27\nFixed #28",
-        "de": "Behoben #27\nBehoben #28",
-        "ru": "Фиксированный #27\nФиксированный #28",
-        "pt": "Fixo # 27\nFixo # 28",
-        "nl": "Vast #27\nVast #28",
-        "fr": "Correction n°27\nCorrection #28",
-        "it": "Fisso #27\nFisso #28",
-        "es": "Arreglado #27\nArreglado #28",
-        "pl": "Naprawiono # 27\nNaprawiono # 28",
-        "uk": "Виправлено #27\nВиправлено #28",
-        "zh-cn": "27号固定\n28号固定"
       }
     },
     "titleLang": {
