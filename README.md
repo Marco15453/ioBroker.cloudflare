@@ -21,6 +21,7 @@ Automatically updates the registered domain name at Cloudflare with your public 
 -->
 ### **WORK IN PROGRESS**
 * Fixed issues with workflow and issues detexcted by ioBroker-Bot
+* Updated Packages
 
 ### 1.2.16 (2026-09-18)
 * Fixed warnings by ioBroker-Bot (W0066)
